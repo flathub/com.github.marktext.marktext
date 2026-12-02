@@ -1,10 +1,10 @@
 {
     "app-id": "com.github.marktext.marktext",
-    "base": "org.electronjs.Electron2.BaseApp",
-    "base-version": "26.08",
     "runtime": "org.freedesktop.Platform",
     "runtime-version": "26.08",
     "sdk": "org.freedesktop.Sdk",
+    "base": "org.electronjs.Electron2.BaseApp",
+    "base-version": "26.08",
     "command": "marktext",
     "rename-desktop-file": "marktext.desktop",
     "rename-icon": "marktext",
