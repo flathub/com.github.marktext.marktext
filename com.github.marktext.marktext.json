@@ -38,8 +38,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-linux-0.23.0.tar.gz",
-                    "sha256": "ed377fe3a2c255212667a083a3e5e645633a5fd760ad7554c3f56785541b9214",
+                    "url": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-0.24.0.tar.gz",
+                    "sha256": "58f64ca4557a12872405b62f8442d735689d1e388ea3207891fcac463646e7f7",
                     "dest": "marktext_binary",
                     "x-checker-data": {
                         "type": "json",
